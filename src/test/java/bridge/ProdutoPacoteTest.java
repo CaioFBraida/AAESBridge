@@ -8,6 +8,7 @@ class ProdutoPacoteTest {
 
     @Test
     void deveRetornarPrecoProdutoPacoteComDescontoLimpeza() {
+
         Desconto desconto = new DescontoLimpeza();
         ProdutoPacote produto = new ProdutoPacote(50.0f);
         produto.setDesconto(desconto);
